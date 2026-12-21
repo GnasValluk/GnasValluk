@@ -1,5 +1,5 @@
 ﻿<div align="center">
-  <img src="assets/banner.webp" width="100%" alt="Sang Phạm — Product Builder. Xé bỏ rườm rà, vẽ mượt trải nghiệm. Đang mở cơ hội mới · TP.HCM · On-site / Hybrid.">
+  <img src="assets/profile-banner.webp" width="100%" alt="Sang Phạm — Product Builder. Xé bỏ rườm rà, vẽ mượt trải nghiệm. Đang mở cơ hội mới · TP.HCM · On-site / Hybrid.">
 </div>
 
 ## Xin chào 👋
@@ -31,5 +31,5 @@ Tôi là **Phạm Duy Sang (Sang Phạm)** — **Product Builder** tại TP.HCM,
 [Portfolio](https://gnasvalluk.github.io/sangpham-portfolio/) · [CV (PDF)](https://gnasvalluk.github.io/sangpham-portfolio/assets/Sang-Pham-CV.pdf) · [phamduysang.work210@gmail.com](mailto:phamduysang.work210@gmail.com) · [Facebook](https://www.facebook.com/IShino.Avery/) · [Threads](https://www.threads.com/@gnasvalluk)
 
 <div align="center">
-  <img src="assets/footer.webp" width="100%" alt="Sang Phạm — Product Builder · Mobile & Web. Làm bằng giấy, mực & một chút code.">
+  <img src="assets/profile-footer.webp" width="100%" alt="Sang Phạm — Product Builder · Mobile & Web. Làm bằng giấy, mực & một chút code.">
 </div>
